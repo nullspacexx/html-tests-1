@@ -43,16 +43,12 @@ picture img {
     border-radius: 8px;
     box-shadow: 5px 5px 3px lightgray;
     overflow: hidden;
-    position: relative;
 }
 
 .category {
     border: 1px solid lightgray;
     border-radius: 5px;
     background-color: pink;
-    position: absolute;
-    top: 5px;
-    right: 5px;
 }
 
 @media screen and (min-width: 768px) {
